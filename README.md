@@ -14,9 +14,10 @@
 
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/m3u8-mp4-video-link-detec/gklhencmhakjpenfakmopkooffnnngej">Chrome</a> ·
-  <a href="https://microsoftedge.microsoft.com/addons/detail/m3u8-mp4-video-link-det/kanjcilkgdlhnapnabjlegdlpnbidooc">Edge</a> ·
+  <a href="https://microsoftedge.microsoft.com/addons/detail/m3u8-mp4-video-link-det/kanjcilkgdlhnapnabjlegdlpnbidooc">Microsoft Edge</a> ·
   <a href="https://addons.mozilla.org/en-US/firefox/addon/m3u8-mp4-video-link-detector/">Firefox</a> ·
-  <a href="https://github.com/jmimohsin/M3U8-MP4-Video-Link-Detector-Extension">Source Code</a>
+  <a href="https://github.com/jmimohsin/M3U8-MP4-Video-Link-Detector-Extension">Github</a> ·
+  <a href="https://coders-hub.com/extensions/video-link-detector">Coders Hub</a>
 </p>
 
 ---
@@ -148,57 +149,6 @@ M3U8-MP4-Video-Link-Detector-Extension/
 ```
 
 The project structure may change as development continues.
-
-## Development
-
-The extension uses **Manifest V3** and standard browser extension technologies.
-
-Contributions are welcome. You can help with:
-
-- Bug fixes
-- Browser compatibility
-- Additional media formats
-- UI improvements
-- Documentation
-- Feature suggestions
-
-To contribute:
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make and test your changes.
-4. Commit your changes.
-5. Push the branch.
-6. Open a pull request.
-
-## Bug Reports
-
-If you find an issue, please [open a GitHub Issue](https://github.com/jmimohsin/M3U8-MP4-Video-Link-Detector-Extension/issues).
-
-When reporting a problem, include:
-
-- Browser and version
-- Extension version
-- Website where the issue occurred
-- Media format, if known
-- Steps to reproduce
-- Expected behavior
-- Actual behavior
-- Relevant screenshots or logs
-
-Do not include private URLs, authentication tokens, cookies, or other sensitive information.
-
-## Limitations
-
-Some websites use DRM, authentication, encryption, or other protections that may prevent media URLs from being detected or accessed.
-
-Detection of a URL does not provide permission to access, download, convert, or redistribute protected or copyrighted content.
-
-## Responsible Use
-
-Use the extension only with media you are authorized to access and use. Respect website terms of service, copyright, DRM, and applicable laws.
-
-The extension does not bypass DRM or provide authorization to access protected content.
 
 ## Support
 
