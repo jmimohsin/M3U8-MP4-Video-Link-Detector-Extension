@@ -1,7 +1,7 @@
 # M3U8 & MP4 Video Link Detector
 
 <p align="center">
-  <img src="assets/icon.png" alt="M3U8 & MP4 Video Link Detector" width="128">
+  <img src="icon.png" alt="M3U8 & MP4 Video Link Detector" width="128">
 </p>
 
 <p align="center">
