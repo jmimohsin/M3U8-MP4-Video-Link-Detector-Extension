@@ -15,8 +15,19 @@ function addHit(tabId, url, type) {
   if (list.some((h) => h.url === url)) return;
   list.unshift({ url, type, time: Date.now() });
   found.set(tabId, list.slice(0, MAX_PER_TAB));
-  chrome.action.setBadgeText({ tabId, text: String(Math.min(list.length, 99)) });
-  chrome.action.setBadgeBackgroundColor({ tabId, color: "#e04a32" });
+  void badge(tabId, list.length);
+}
+
+async function badge(tabId, count) {
+  if (!Number.isInteger(tabId) || tabId < 0) return;
+  try {
+    await chrome.action.setBadgeText({ tabId, text: count ? String(Math.min(count, 99)) : "" });
+    await chrome.action.setBadgeBackgroundColor({ tabId, color: "#075fde" });
+  } catch (error) {
+    // The tab may close between detection and either toolbar update.
+    if (/No tab with id|Invalid tab ID/i.test(error?.message || "")) found.delete(tabId);
+    else console.warn("Video Link Detector could not update its toolbar count.", error);
+  }
 }
 
 function classify(url) {
@@ -37,7 +48,7 @@ chrome.webRequest.onBeforeRequest.addListener(
 chrome.tabs.onUpdated.addListener((tabId, info) => {
   if (info.status === "loading" && info.url) {
     found.delete(tabId);
-    chrome.action.setBadgeText({ tabId, text: "" });
+    void badge(tabId, 0);
   }
 });
 
@@ -50,14 +61,16 @@ chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
   }
   if (msg.type === "clear") {
     found.delete(msg.tabId);
-    chrome.action.setBadgeText({ tabId: msg.tabId, text: "" });
+    void badge(msg.tabId, 0);
     sendResponse({ ok: true });
     return true;
   }
   if (msg.type === "send" || msg.type === "open") {
     const base = PAGES[msg.target === "play" ? "play" : "download"];
-    chrome.tabs.create({ url: `${base}?url=${encodeURIComponent(msg.url)}` });
-    sendResponse({ ok: true });
+    void chrome.tabs.create({ url: `${base}?url=${encodeURIComponent(msg.url)}` }).then(
+      () => sendResponse({ ok: true }),
+      () => sendResponse({ ok: false, error: "Could not open a tab. Try again from the popup." }),
+    );
     return true;
   }
   return false;
