@@ -2,7 +2,17 @@
 
 See which playlists and video files a page loads as it plays. Copy a URL or open it in a Coders Hub media tool.
 
-**Install** &nbsp; [Chrome Web Store](https://chromewebstore.google.com/detail/m3u8-mp4-video-link-detec/gklhencmhakjpenfakmopkooffnnngej) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/m3u8-mp4-video-link-det/kanjcilkgdlhnapnabjlegdlpnbidooc) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/m3u8-mp4-video-link-detector/) · [Coders Hub guide](https://coders-hub.com/extensions/video-link-detector)
+## Install M3U8 & MP4 Video Link Detector
+
+Choose your browser to open its official store and confirm the installation.
+
+| **[Add to Chrome](https://chromewebstore.google.com/detail/m3u8-mp4-video-link-detec/gklhencmhakjpenfakmopkooffnnngej)** | **[Get for Edge](https://microsoftedge.microsoft.com/addons/detail/m3u8-mp4-video-link-det/kanjcilkgdlhnapnabjlegdlpnbidooc)** | **[Add to Firefox](https://addons.mozilla.org/en-US/firefox/addon/m3u8-mp4-video-link-detector/)** |
+| :---: | :---: | :---: |
+| Chrome Web Store | Microsoft Edge Add-ons | Firefox Add-ons |
+
+**Try it now.** Pin the extension to your toolbar for quick access. Start a video you own, open **Video Link Detector** and choose **Copy** beside a detected link.
+
+[View the extension guide on Coders Hub](https://coders-hub.com/extensions/video-link-detector)
 
 ![An HLS playlist and two direct video files beside a sample film](assets/chrome-store/screenshot-1280x800.png)
 
@@ -30,34 +40,9 @@ The extension uses `webRequest` and site access to spot matching URLs as pages l
 
 **Play** and **Download** include the selected URL in the destination tool address. Treat private links and query strings as sensitive. Remove them from screenshots and bug reports.
 
-## Installation from Source
+## Test from source
 
-You can also run the extension from the source code.
-
-### Chrome, Edge, Brave, Arc or Opera
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/jmimohsin/M3U8-MP4-Video-Link-Detector-Extension.git
-```
-
-2. Open your browser's extensions page. For Chromium-based browsers, open:
-
-```text
-chrome://extensions
-```
-
-3. Enable **Developer mode**.
-4. Click **Load unpacked**.
-5. Select the cloned extension directory.
-6. Open a webpage containing a video.
-7. Play or load the video.
-8. Click the **Coders Hub** extension icon to view detected links.
-
-### Firefox
-
-The extension is also available through [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/m3u8-mp4-video-link-detector/).
+Clone the repository, open `chrome://extensions` in Chrome and enable **Developer mode**. Choose **Load unpacked** and select the folder containing `manifest.json`. Play a test video and check that the detected link appears in the popup.
 
 ## Project Structure
 
@@ -73,26 +58,14 @@ M3U8-MP4-Video-Link-Detector-Extension/
 └── README.md
 ```
 
-The project structure may change as development continues.
+[Store artwork](./assets/chrome-store) includes the screenshot and promotional tile. The screenshot uses sample data.
 
-## Support
+## Support the extension
 
-If you find the extension useful, you can support the project by starring the repository, reporting issues, contributing improvements, or supporting Coders Hub.
+If this extension saves you time, a star on GitHub or a review in your browser’s store helps others find it.
 
-- [GitHub Repository](https://github.com/jmimohsin/M3U8-MP4-Video-Link-Detector-Extension)
-- [Support Coders Hub](https://coders-hub.com/support)
-- [Coders Hub](https://coders-hub.com)
+**[☕ Buy me a coffee](https://buymeacoffee.com/coders_hub)** · [Report an issue](https://github.com/jmimohsin/M3U8-MP4-Video-Link-Detector-Extension/issues) · [Support Coders Hub](https://coders-hub.com/support)
 
 ---
 
-<p align="center">
-  Built with ❤️ by <a href="https://coders-hub.com">Coders Hub</a>
-</p>
-
-## Store artwork
-
-[Popup screenshot · 1280 × 800](assets/chrome-store/screenshot-1280x800.png) · [Promotional tile · 440 × 280](assets/chrome-store/promo-440x280.png)
-
-The screenshot shows the extension popup rendered with sample data on an illustrative page.
-
-[Report an issue](https://github.com/jmimohsin/M3U8-MP4-Video-Link-Detector-Extension/issues) · [Support Coders Hub](https://coders-hub.com/support)
+Built with ❤️ by [Coders Hub](https://coders-hub.com/)
